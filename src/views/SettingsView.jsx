@@ -17,21 +17,6 @@ export default function SettingsView({ settings, onChange, transactions, onClear
 
       <div className="settings-grid">
         <section className="card">
-          <h2>Profile</h2>
-          <label className="setting-field">
-            <span>Your name</span>
-            <input
-              type="text"
-              maxLength={30}
-              placeholder="e.g. Kavya"
-              value={settings.name === 'K' ? '' : settings.name}
-              onChange={(e) => onChange({ name: e.target.value || 'K' })}
-            />
-            <small>The first letter appears in the avatar at the top.</small>
-          </label>
-        </section>
-
-        <section className="card">
           <h2>Appearance</h2>
           <div className="segmented" role="group" aria-label="Theme">
             <button
